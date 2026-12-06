@@ -270,6 +270,48 @@
   ]
  },
  {
+  "id": "event name with a trailing newline [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "sign_up\n",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a trailing newline [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "sign_up\n",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a trailing newline [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "sign_up\n",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
   "id": "event name with an underscore first [firebase]",
   "kind": "event",
   "profile": "firebase",

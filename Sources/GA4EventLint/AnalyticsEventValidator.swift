@@ -143,7 +143,9 @@ private struct Run {
     }
 
     private func matches(_ pattern: String, _ text: String) -> Bool {
-        guard let regex = try? NSRegularExpression(pattern: pattern) else { return false }
+        // ICU's `$` also matches before a final newline; JavaScript's does not.
+        let anchored = pattern.hasSuffix("$") ? String(pattern.dropLast()) + "\\z" : pattern
+        guard let regex = try? NSRegularExpression(pattern: anchored) else { return false }
         let range = NSRange(text.startIndex..., in: text)
         return regex.firstMatch(in: text, range: range) != nil
     }

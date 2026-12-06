@@ -32,6 +32,7 @@ event('event name starts with a digit', ALL, '1st_open', {}, [['event-name-forma
 event('event name with a hyphen', ALL, 'my-event', {}, [['event-name-format', 'name']]);
 event('event name with a space', ALL, 'my event', {}, [['event-name-format', 'name']]);
 event('empty event name', ALL, '', {}, [['event-name-format', 'name']]);
+event('event name with a trailing newline', ALL, 'sign_up\n', {}, [['event-name-format', 'name']]);
 event('event name with an underscore first', ALL, '_internal', {}, [['event-name-format', 'name']]);
 event('non-English letters in an event name', ALL, 'événement_vu', {}, by({
   firebase: [['event-name-format', 'name']],
