@@ -1,0 +1,2591 @@
+[
+ {
+  "id": "valid event [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "sign_up",
+  "params": {
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "valid event [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "sign_up",
+  "params": {
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "valid event [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "sign_up",
+  "params": {
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "event name at 40 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "event name at 40 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "event name at 40 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "event name at 41 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": [
+   [
+    "event-name-length",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name at 41 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": [
+   [
+    "event-name-length",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name at 41 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": [
+   [
+    "event-name-length",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name starts with a digit [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "1st_open",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name starts with a digit [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "1st_open",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name starts with a digit [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "1st_open",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a hyphen [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "my-event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a hyphen [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "my-event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a hyphen [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "my-event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a space [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "my event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a space [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "my event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with a space [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "my event",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "empty event name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "empty event name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "empty event name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with an underscore first [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "_internal",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with an underscore first [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "_internal",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "event name with an underscore first [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "_internal",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "non-English letters in an event name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "événement_vu",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "non-English letters in an event name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "événement_vu",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "non-English letters in an event name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "événement_vu",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "40 non-English letters [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "éaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "41 non-English letters [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "éaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "params": {},
+  "expect": [
+   [
+    "event-name-length",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "session_start is reserved [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "session_start",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "session_start is reserved [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "session_start",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "session_start is reserved [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "session_start",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "app_background is reserved on Firebase only [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "app_background",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "app_background is reserved on Firebase only [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "app_background",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "app_background is reserved on Firebase only [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "app_background",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "page_view is reserved on the web [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "page_view",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "page_view is reserved on the web [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "page_view",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "page_view is reserved on the web [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "page_view",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "notification_send is reserved on apps and MP [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "notification_send",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "notification_send is reserved on apps and MP [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "notification_send",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "notification_send is reserved on apps and MP [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "notification_send",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_ event prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "firebase_custom",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved-prefix",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_ event prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "firebase_custom",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "firebase_ event prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "firebase_custom",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "google_ event prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "google_thing",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved-prefix",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "google_ event prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "google_thing",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "google_ event prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "google_thing",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "ga_ event prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ga_thing",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved-prefix",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ event prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ga_thing",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "ga_ event prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ga_thing",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "query_id event prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "query_id_lookup",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "query_id event prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "query_id_lookup",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved-prefix",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "query_id event prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "query_id_lookup",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "reserved name and prefix together [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "firebase_campaign",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ],
+   [
+    "event-name-reserved-prefix",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "reserved name and prefix together [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "firebase_campaign",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "reserved name and prefix together [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "firebase_campaign",
+  "params": {},
+  "expect": [
+   [
+    "event-name-reserved",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "25 parameters [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "25 parameters [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "25 parameters [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "26 parameters [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1,
+   "p26": 1
+  },
+  "expect": [
+   [
+    "param-count",
+    "params"
+   ]
+  ]
+ },
+ {
+  "id": "26 parameters [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1,
+   "p26": 1
+  },
+  "expect": [
+   [
+    "param-count",
+    "params"
+   ]
+  ]
+ },
+ {
+  "id": "26 parameters [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "big_event",
+  "params": {
+   "p01": 1,
+   "p02": 1,
+   "p03": 1,
+   "p04": 1,
+   "p05": 1,
+   "p06": 1,
+   "p07": 1,
+   "p08": 1,
+   "p09": 1,
+   "p10": 1,
+   "p11": 1,
+   "p12": 1,
+   "p13": 1,
+   "p14": 1,
+   "p15": 1,
+   "p16": 1,
+   "p17": 1,
+   "p18": 1,
+   "p19": 1,
+   "p20": 1,
+   "p21": 1,
+   "p22": 1,
+   "p23": 1,
+   "p24": 1,
+   "p25": 1,
+   "p26": 1
+  },
+  "expect": [
+   [
+    "param-count",
+    "params"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name at 40 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "parameter name at 40 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "parameter name at 40 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": []
+ },
+ {
+  "id": "parameter name at 41 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": [
+   [
+    "param-name-length",
+    "params.paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name at 41 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": [
+   [
+    "param-name-length",
+    "params.paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name at 41 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "expect": [
+   [
+    "param-name-length",
+    "params.paaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name with a hyphen [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "item-id": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.item-id"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name with a hyphen [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "item-id": "a"
+  },
+  "expect": []
+ },
+ {
+  "id": "parameter name with a hyphen [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "item-id": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.item-id"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name starting with a digit [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "2nd": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.2nd"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name starting with a digit [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "2nd": "a"
+  },
+  "expect": []
+ },
+ {
+  "id": "parameter name starting with a digit [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "2nd": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.2nd"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name with an underscore first [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params._x"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name with an underscore first [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params._x"
+   ]
+  ]
+ },
+ {
+  "id": "parameter name with an underscore first [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params._x"
+   ],
+   [
+    "param-name-reserved-prefix",
+    "params._x"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ parameter prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "ga_session": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.ga_session"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ parameter prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "ga_session": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.ga_session"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ parameter prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "ga_session": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.ga_session"
+   ]
+  ]
+ },
+ {
+  "id": "google_ parameter prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "google_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.google_x"
+   ]
+  ]
+ },
+ {
+  "id": "google_ parameter prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "google_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.google_x"
+   ]
+  ]
+ },
+ {
+  "id": "google_ parameter prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "google_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.google_x"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_ parameter prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_x"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_ parameter prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_x"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_ parameter prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_x"
+   ]
+  ]
+ },
+ {
+  "id": "gtag. parameter prefix [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "gtag.x": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.gtag.x"
+   ]
+  ]
+ },
+ {
+  "id": "gtag. parameter prefix [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "gtag.x": "a"
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.gtag.x"
+   ]
+  ]
+ },
+ {
+  "id": "gtag. parameter prefix [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "gtag.x": "a"
+  },
+  "expect": [
+   [
+    "param-name-format",
+    "params.gtag.x"
+   ],
+   [
+    "param-name-reserved-prefix",
+    "params.gtag.x"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_conversion parameter [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_conversion": 1
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_conversion"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_conversion parameter [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_conversion": 1
+  },
+  "expect": [
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_conversion"
+   ]
+  ]
+ },
+ {
+  "id": "firebase_conversion parameter [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "firebase_conversion": 1
+  },
+  "expect": [
+   [
+    "param-name-reserved",
+    "params.firebase_conversion"
+   ],
+   [
+    "param-name-reserved-prefix",
+    "params.firebase_conversion"
+   ]
+  ]
+ },
+ {
+  "id": "value at 100 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "value at 100 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "value at 100 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "value at 101 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "value at 101 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "value at 101 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "100 euro signs [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": []
+ },
+ {
+  "id": "100 euro signs [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": []
+ },
+ {
+  "id": "100 euro signs [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": []
+ },
+ {
+  "id": "101 euro signs [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "101 euro signs [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "101 euro signs [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "numbers are not length-checked [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "value": 1234567,
+   "ok": true
+  },
+  "expect": []
+ },
+ {
+  "id": "numbers are not length-checked [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "value": 1234567,
+   "ok": true
+  },
+  "expect": []
+ },
+ {
+  "id": "numbers are not length-checked [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "value": 1234567,
+   "ok": true
+  },
+  "expect": []
+ },
+ {
+  "id": "page_title at 300 [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.page_title"
+   ]
+  ]
+ },
+ {
+  "id": "page_title at 300 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "page_title at 300 [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.page_title"
+   ]
+  ]
+ },
+ {
+  "id": "page_title at 301 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.page_title"
+   ]
+  ]
+ },
+ {
+  "id": "page_referrer at 420 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_referrer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "page_referrer at 421 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_referrer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.page_referrer"
+   ]
+  ]
+ },
+ {
+  "id": "page_location at 1000 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_location": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": []
+ },
+ {
+  "id": "page_location at 1001 [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "page_location": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.page_location"
+   ]
+  ]
+ },
+ {
+  "id": "valid user property [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "plan",
+  "value": "pro",
+  "expect": []
+ },
+ {
+  "id": "valid user property [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "plan",
+  "value": "pro",
+  "expect": []
+ },
+ {
+  "id": "valid user property [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "plan",
+  "value": "pro",
+  "expect": []
+ },
+ {
+  "id": "user property name at 24 [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": []
+ },
+ {
+  "id": "user property name at 24 [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": []
+ },
+ {
+  "id": "user property name at 24 [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": []
+ },
+ {
+  "id": "user property name at 25 [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-length",
+    "userProperties.uaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "user property name at 25 [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-length",
+    "userProperties.uaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "user property name at 25 [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "uaaaaaaaaaaaaaaaaaaaaaaaa",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-length",
+    "userProperties.uaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  ]
+ },
+ {
+  "id": "user property value at 36 [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": []
+ },
+ {
+  "id": "user property value at 36 [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": []
+ },
+ {
+  "id": "user property value at 36 [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": []
+ },
+ {
+  "id": "user property value at 37 [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": [
+   [
+    "user-property-value-length",
+    "userProperties.plan"
+   ]
+  ]
+ },
+ {
+  "id": "user property value at 37 [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": [
+   [
+    "user-property-value-length",
+    "userProperties.plan"
+   ]
+  ]
+ },
+ {
+  "id": "user property value at 37 [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "plan",
+  "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "expect": [
+   [
+    "user-property-value-length",
+    "userProperties.plan"
+   ]
+  ]
+ },
+ {
+  "id": "user property with no value [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "plan",
+  "value": null,
+  "expect": []
+ },
+ {
+  "id": "user property with no value [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "plan",
+  "value": null,
+  "expect": []
+ },
+ {
+  "id": "user property with no value [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "plan",
+  "value": null,
+  "expect": []
+ },
+ {
+  "id": "user property name with a hyphen [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "plan-tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-format",
+    "userProperties.plan-tier"
+   ]
+  ]
+ },
+ {
+  "id": "user property name with a hyphen [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "plan-tier",
+  "value": "x",
+  "expect": []
+ },
+ {
+  "id": "user property name with a hyphen [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "plan-tier",
+  "value": "x",
+  "expect": []
+ },
+ {
+  "id": "user_id is reserved [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "user_id",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.user_id"
+   ]
+  ]
+ },
+ {
+  "id": "user_id is reserved [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "user_id",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.user_id"
+   ]
+  ]
+ },
+ {
+  "id": "user_id is reserved [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "user_id",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.user_id"
+   ]
+  ]
+ },
+ {
+  "id": "first_open_time is reserved [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "first_open_time",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.first_open_time"
+   ]
+  ]
+ },
+ {
+  "id": "first_open_time is reserved [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "first_open_time",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.first_open_time"
+   ]
+  ]
+ },
+ {
+  "id": "first_open_time is reserved [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "first_open_time",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved",
+    "userProperties.first_open_time"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ user property prefix [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ga_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved-prefix",
+    "userProperties.ga_tier"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ user property prefix [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ga_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved-prefix",
+    "userProperties.ga_tier"
+   ]
+  ]
+ },
+ {
+  "id": "ga_ user property prefix [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ga_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved-prefix",
+    "userProperties.ga_tier"
+   ]
+  ]
+ },
+ {
+  "id": "user property with an underscore first [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-format",
+    "userProperties._tier"
+   ]
+  ]
+ },
+ {
+  "id": "user property with an underscore first [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved-prefix",
+    "userProperties._tier"
+   ]
+  ]
+ },
+ {
+  "id": "user property with an underscore first [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "_tier",
+  "value": "x",
+  "expect": [
+   [
+    "user-property-name-reserved-prefix",
+    "userProperties._tier"
+   ]
+  ]
+ },
+ {
+  "id": "email parameter name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "user_email": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.user_email"
+   ]
+  ]
+ },
+ {
+  "id": "email parameter name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "user_email": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.user_email"
+   ]
+  ]
+ },
+ {
+  "id": "email parameter name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "user_email": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.user_email"
+   ]
+  ]
+ },
+ {
+  "id": "phone parameter name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "phone": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.phone"
+   ]
+  ]
+ },
+ {
+  "id": "phone parameter name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "phone": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.phone"
+   ]
+  ]
+ },
+ {
+  "id": "phone parameter name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "phone": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.phone"
+   ]
+  ]
+ },
+ {
+  "id": "first_name parameter name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "first_name": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.first_name"
+   ]
+  ]
+ },
+ {
+  "id": "first_name parameter name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "first_name": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.first_name"
+   ]
+  ]
+ },
+ {
+  "id": "first_name parameter name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "first_name": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.first_name"
+   ]
+  ]
+ },
+ {
+  "id": "item_name is not personal data [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "item_name": "Shoe",
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "item_name is not personal data [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "item_name": "Shoe",
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "item_name is not personal data [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "item_name": "Shoe",
+   "method": "google"
+  },
+  "expect": []
+ },
+ {
+  "id": "email address value [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "jane.doe@example.com"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "email address value [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "jane.doe@example.com"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "email address value [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "jane.doe@example.com"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "international phone value [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "+44 20 7946 0958"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "international phone value [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "+44 20 7946 0958"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "international phone value [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "+44 20 7946 0958"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "grouped phone value [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "555-123-4567"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "grouped phone value [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "555-123-4567"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "grouped phone value [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "contact": "555-123-4567"
+  },
+  "expect": [
+   [
+    "pii-value",
+    "params.contact"
+   ]
+  ]
+ },
+ {
+  "id": "a date is not a phone number [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "day": "2024-01-15"
+  },
+  "expect": []
+ },
+ {
+  "id": "a date is not a phone number [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "day": "2024-01-15"
+  },
+  "expect": []
+ },
+ {
+  "id": "a date is not a phone number [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "day": "2024-01-15"
+  },
+  "expect": []
+ },
+ {
+  "id": "an order id is not a phone number [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "order": "12345678"
+  },
+  "expect": []
+ },
+ {
+  "id": "an order id is not a phone number [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "order": "12345678"
+  },
+  "expect": []
+ },
+ {
+  "id": "an order id is not a phone number [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "order": "12345678"
+  },
+  "expect": []
+ },
+ {
+  "id": "personal data checks off [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "user_email": "jane@example.com"
+  },
+  "expect": []
+ },
+ {
+  "id": "personal data checks off [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "user_email": "jane@example.com"
+  },
+  "expect": []
+ },
+ {
+  "id": "personal data checks off [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "user_email": "jane@example.com"
+  },
+  "expect": []
+ },
+ {
+  "id": "email user property [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "email",
+  "value": "x",
+  "expect": [
+   [
+    "pii-name",
+    "userProperties.email"
+   ]
+  ]
+ },
+ {
+  "id": "email user property [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "email",
+  "value": "x",
+  "expect": [
+   [
+    "pii-name",
+    "userProperties.email"
+   ]
+  ]
+ },
+ {
+  "id": "email user property [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "email",
+  "value": "x",
+  "expect": [
+   [
+    "pii-name",
+    "userProperties.email"
+   ]
+  ]
+ },
+ {
+  "id": "email in a user property value [firebase]",
+  "kind": "userProperty",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "contact",
+  "value": "jane@example.com",
+  "expect": [
+   [
+    "pii-value",
+    "userProperties.contact"
+   ]
+  ]
+ },
+ {
+  "id": "email in a user property value [gtag]",
+  "kind": "userProperty",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "contact",
+  "value": "jane@example.com",
+  "expect": [
+   [
+    "pii-value",
+    "userProperties.contact"
+   ]
+  ]
+ },
+ {
+  "id": "email in a user property value [measurement-protocol]",
+  "kind": "userProperty",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "contact",
+  "value": "jane@example.com",
+  "expect": [
+   [
+    "pii-value",
+    "userProperties.contact"
+   ]
+  ]
+ }
+]
