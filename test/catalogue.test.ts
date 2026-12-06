@@ -52,6 +52,11 @@ test('500 distinct events pass on Firebase, 501 fail', () => {
   assert.deepEqual(lint.validateCatalogue({ profile: 'gtag', events: events(501) }), []);
 });
 
+test('a repeated event name counts once toward the 500', () => {
+  const events = [...Array.from({ length: 500 }, (_, i) => ({ name: `event_${i}` })), { name: 'event_0' }];
+  assert.deepEqual(lint.validateCatalogue({ profile: 'firebase', events }), []);
+});
+
 test('25 user properties pass, 26 fail', () => {
   const props = (n: number) => Array.from({ length: n }, (_, i) => `prop_${i}`);
   for (const profile of lint.PROFILES) {

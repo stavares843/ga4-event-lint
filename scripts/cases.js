@@ -100,6 +100,8 @@ event('value at 100', ALL, 'ev', { label: str(100) }, []);
 event('value at 101', ALL, 'ev', { label: str(101) }, [['param-value-length', 'params.label']]);
 event('100 euro signs', ALL, 'ev', { label: str(100, '€') }, []);
 event('101 euro signs', ALL, 'ev', { label: str(101, '€') }, [['param-value-length', 'params.label']]);
+event('100 emoji', ALL, 'ev', { label: str(100, '😀') }, []);
+event('101 emoji', ALL, 'ev', { label: str(101, '😀') }, [['param-value-length', 'params.label']]);
 event('numbers are not length-checked', ALL, 'ev', { value: 1234567, ok: true }, []);
 event('page_title at 300', ALL, 'ev', { page_title: str(300) }, by({
   firebase: [['param-value-length', 'params.page_title']],
@@ -131,6 +133,7 @@ userProperty('user property with an underscore first', ALL, '_tier', 'x', by({
 // Personal data
 event('email parameter name', ALL, 'ev', { user_email: 'x' }, [['pii-name', 'params.user_email']], true);
 event('phone parameter name', ALL, 'ev', { phone: 'x' }, [['pii-name', 'params.phone']], true);
+event('email between underscores', ALL, 'ev', { a_email_b: 'x' }, [['pii-name', 'params.a_email_b']], true);
 event('first_name parameter name', ALL, 'ev', { first_name: 'x' }, [['pii-name', 'params.first_name']], true);
 event('item_name is not personal data', ALL, 'ev', { item_name: 'Shoe', method: 'google' }, [], true);
 event('email address value', ALL, 'ev', { contact: 'jane.doe@example.com' }, [['pii-value', 'params.contact']], true);

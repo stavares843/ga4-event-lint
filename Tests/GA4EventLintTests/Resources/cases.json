@@ -1620,6 +1620,87 @@
   ]
  },
  {
+  "id": "100 emoji [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": []
+ },
+ {
+  "id": "100 emoji [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": []
+ },
+ {
+  "id": "100 emoji [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": []
+ },
+ {
+  "id": "101 emoji [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "101 emoji [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
+  "id": "101 emoji [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "ev",
+  "params": {
+   "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "expect": [
+   [
+    "param-value-length",
+    "params.label"
+   ]
+  ]
+ },
+ {
   "id": "numbers are not length-checked [firebase]",
   "kind": "event",
   "profile": "firebase",
@@ -2253,6 +2334,54 @@
    [
     "pii-name",
     "params.phone"
+   ]
+  ]
+ },
+ {
+  "id": "email between underscores [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "a_email_b": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.a_email_b"
+   ]
+  ]
+ },
+ {
+  "id": "email between underscores [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "a_email_b": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.a_email_b"
+   ]
+  ]
+ },
+ {
+  "id": "email between underscores [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": true,
+  "name": "ev",
+  "params": {
+   "a_email_b": "x"
+  },
+  "expect": [
+   [
+    "pii-name",
+    "params.a_email_b"
    ]
   ]
  },
