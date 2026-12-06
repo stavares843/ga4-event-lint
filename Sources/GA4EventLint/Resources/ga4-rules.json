@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "verified": "2026-12-06",
+  "docs": {
+    "gaLimits": "https://support.google.com/analytics/answer/9267744",
+    "gaNaming": "https://support.google.com/analytics/answer/13316687",
+    "gaPii": "https://support.google.com/analytics/answer/6366371",
+    "firebaseAnalytics": "https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics",
+    "firebaseEvent": "https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event",
+    "firebaseUserProperty": "https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.UserProperty",
+    "mpLimits": "https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events",
+    "mpReserved": "https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference"
+  },
+  "charsets": {
+    "ascii": { "label": "ASCII letters", "start": "^[A-Za-z]", "body": "^[A-Za-z0-9_]*$" },
+    "unicode": { "label": "letters", "start": "^\\p{L}", "body": "^[\\p{L}\\p{N}_]*$" }
+  },
+  "profiles": {
+    "firebase": {
+      "description": "Firebase Analytics SDK (Android, iOS, Flutter, Unity)",
+      "rules": {
+        "event-name-length": { "max": 40, "docs": "firebaseAnalytics" },
+        "event-name-format": { "charset": "ascii", "docs": "firebaseAnalytics" },
+        "event-name-reserved": {
+          "names": [
+            "ad_activeview", "ad_click", "ad_exposure", "ad_query", "ad_reward", "adunit_exposure",
+            "app_background", "app_clear_data", "app_exception", "app_install", "app_remove",
+            "app_store_refund", "app_store_subscription_cancel", "app_store_subscription_convert",
+            "app_store_subscription_renew", "app_update", "app_upgrade",
+            "dynamic_link_app_open", "dynamic_link_app_update", "dynamic_link_first_open",
+            "error", "firebase_campaign", "firebase_in_app_message_action",
+            "firebase_in_app_message_dismiss", "firebase_in_app_message_impression",
+            "first_open", "first_visit", "notification_dismiss", "notification_foreground",
+            "notification_open", "notification_receive", "notification_send", "os_update",
+            "session_start", "session_start_with_rollout", "user_engagement"
+          ],
+          "docs": "firebaseEvent",
+          "sources": ["firebaseEvent", "gaNaming"]
+        },
+        "event-name-reserved-prefix": { "prefixes": ["firebase_", "google_", "ga_"], "docs": "firebaseAnalytics" },
+        "event-count": { "max": 500, "docs": "firebaseAnalytics", "sources": ["firebaseAnalytics", "gaLimits"] },
+        "param-count": { "max": 25, "docs": "firebaseAnalytics" },
+        "param-name-length": { "max": 40, "docs": "firebaseAnalytics" },
+        "param-name-format": { "charset": "ascii", "docs": "firebaseAnalytics" },
+        "param-name-reserved-prefix": { "prefixes": ["firebase_", "google_", "ga_"], "docs": "firebaseAnalytics" },
+        "param-value-length": { "max": 100, "docs": "firebaseAnalytics" },
+        "user-property-count": { "max": 25, "docs": "firebaseAnalytics" },
+        "user-property-name-length": { "max": 24, "docs": "firebaseAnalytics" },
+        "user-property-name-format": { "charset": "ascii", "docs": "firebaseAnalytics" },
+        "user-property-name-reserved": {
+          "names": ["first_open_time", "first_visit_time", "last_deep_link_referrer", "user_id", "first_open_after_install"],
+          "docs": "firebaseUserProperty"
+        },
+        "user-property-name-reserved-prefix": { "prefixes": ["firebase_", "google_", "ga_"], "docs": "firebaseAnalytics" },
+        "user-property-value-length": { "max": 36, "docs": "firebaseAnalytics" }
+      }
+    },
+    "gtag": {
+      "description": "Google tag (gtag.js) and Google Tag Manager on a web data stream",
+      "rules": {
+        "event-name-length": { "max": 40, "docs": "gaLimits" },
+        "event-name-format": { "charset": "unicode", "docs": "gaNaming" },
+        "event-name-reserved": {
+          "names": [
+            "ad_impression", "app_remove", "app_store_refund", "app_store_subscription_cancel",
+            "app_store_subscription_renew", "click", "error", "file_download", "first_open",
+            "first_visit", "form_start", "form_submit", "in_app_purchase", "page_view", "scroll",
+            "session_start", "user_engagement", "view_complete", "video_progress", "video_start",
+            "view_search_results"
+          ],
+          "docs": "gaNaming"
+        },
+        "event-name-reserved-prefix": { "prefixes": ["query_id"], "docs": "gaNaming" },
+        "param-count": { "max": 25, "docs": "gaLimits" },
+        "param-name-length": { "max": 40, "docs": "gaLimits" },
+        "param-name-reserved-prefix": { "prefixes": ["_", "firebase_", "ga_", "google_", "gtag."], "docs": "gaNaming" },
+        "param-value-length": {
+          "max": 100,
+          "overrides": { "page_title": 300, "page_referrer": 420, "page_location": 1000 },
+          "docs": "gaLimits"
+        },
+        "user-property-count": { "max": 25, "docs": "gaLimits" },
+        "user-property-name-length": { "max": 24, "docs": "gaLimits" },
+        "user-property-name-reserved": {
+          "names": ["first_open_time", "first_visit_time", "last_deep_link_referrer", "user_id", "first_open_after_install"],
+          "docs": "gaNaming"
+        },
+        "user-property-name-reserved-prefix": { "prefixes": ["_", "firebase_", "ga_", "google_"], "docs": "gaNaming" },
+        "user-property-value-length": { "max": 36, "docs": "gaLimits" }
+      }
+    },
+    "measurement-protocol": {
+      "description": "GA4 Measurement Protocol (server-to-server)",
+      "rules": {
+        "event-name-length": { "max": 40, "docs": "mpLimits" },
+        "event-name-format": { "charset": "ascii", "docs": "mpLimits" },
+        "event-name-reserved": {
+          "names": [
+            "ad_activeview", "ad_click", "ad_exposure", "ad_query", "ad_reward", "adunit_exposure",
+            "app_clear_data", "app_exception", "app_install", "app_remove", "app_store_refund",
+            "app_update", "app_upgrade", "dynamic_link_app_open", "dynamic_link_app_update",
+            "dynamic_link_first_open", "error", "firebase_campaign", "firebase_in_app_message_action",
+            "firebase_in_app_message_dismiss", "firebase_in_app_message_impression", "first_open",
+            "first_visit", "notification_dismiss", "notification_foreground", "notification_open",
+            "notification_receive", "notification_send", "os_update", "session_start", "user_engagement"
+          ],
+          "docs": "mpReserved"
+        },
+        "param-count": { "max": 25, "docs": "mpLimits" },
+        "param-name-length": { "max": 40, "docs": "mpLimits" },
+        "param-name-format": { "charset": "ascii", "docs": "mpLimits" },
+        "param-name-reserved": { "names": ["firebase_conversion"], "docs": "mpReserved" },
+        "param-name-reserved-prefix": { "prefixes": ["_", "firebase_", "ga_", "google_", "gtag."], "docs": "mpReserved" },
+        "param-value-length": { "max": 100, "docs": "mpLimits" },
+        "user-property-count": { "max": 25, "docs": "mpLimits" },
+        "user-property-name-length": { "max": 24, "docs": "mpLimits" },
+        "user-property-name-reserved": {
+          "names": ["first_open_time", "first_visit_time", "last_deep_link_referrer", "user_id", "first_open_after_install"],
+          "docs": "mpReserved"
+        },
+        "user-property-name-reserved-prefix": { "prefixes": ["_", "firebase_", "ga_", "google_"], "docs": "mpReserved" },
+        "user-property-value-length": { "max": 36, "docs": "mpLimits" }
+      }
+    }
+  },
+  "personalData": {
+    "pii-name": {
+      "terms": [
+        "email", "e_mail", "email_address", "phone", "phone_number", "telephone", "msisdn",
+        "first_name", "last_name", "full_name", "surname", "user_name", "customer_name",
+        "address", "street_address", "postal_address", "ssn", "social_security_number",
+        "passport", "date_of_birth", "birthdate", "dob", "ip_address"
+      ],
+      "docs": "gaPii"
+    },
+    "pii-value": {
+      "patterns": {
+        "an email address": "^[^\\s@]+@[^\\s@]+\\.[A-Za-z]{2,}$",
+        "a phone number": "^(?:\\+[0-9][0-9 ().-]{6,18}[0-9]|\\(?[0-9]{3}\\)?[ .-][0-9]{3}[ .-][0-9]{4})$"
+      },
+      "docs": "gaPii"
+    }
+  }
+}
