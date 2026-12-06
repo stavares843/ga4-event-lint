@@ -4,6 +4,8 @@ Checks Google Analytics 4 and Firebase Analytics events, parameters and user
 properties against Google's documented limits and reserved names, so a tracking
 plan fails in CI instead of in production.
 
+![Terminal animation of ga4-event-lint running](https://raw.githubusercontent.com/stavares843/ga4-event-lint/main/docs/ga4-event-lint.gif)
+
 ```
 plan.json: 3 problem(s)
   x event-name-reserved  events.session_start.name  "session_start" is a reserved event name
