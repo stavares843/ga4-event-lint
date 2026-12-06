@@ -20,7 +20,6 @@ export interface ValidateOptions {
   profile?: Profile;
   /** The "looks like personal data" checks. Default true; `false` turns them off. */
   personalData?: boolean | PersonalDataOptions;
-  /** Rule ids to skip. */
   ignore?: RuleId[];
 }
 

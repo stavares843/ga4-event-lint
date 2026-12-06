@@ -10,18 +10,14 @@ const str = (n, ch = 'x') => ch.repeat(n);
 const manyParams = (n) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`p${String(i + 1).padStart(2, '0')}`, 1]));
 
 const cases = [];
-function event(id, profiles, eventName, params, expect, personalData = false) {
+function add(kind, key, id, profiles, caseName, data, expect, personalData = false) {
   for (const profile of profiles) {
     const e = typeof expect === 'function' ? expect(profile) : expect;
-    cases.push({ id: `${id} [${profile}]`, kind: 'event', profile, personalData, name: eventName, params, expect: e });
+    cases.push({ id: `${id} [${profile}]`, kind, profile, personalData, name: caseName, [key]: data, expect: e });
   }
 }
-function userProperty(id, profiles, propName, value, expect, personalData = false) {
-  for (const profile of profiles) {
-    const e = typeof expect === 'function' ? expect(profile) : expect;
-    cases.push({ id: `${id} [${profile}]`, kind: 'userProperty', profile, personalData, name: propName, value, expect: e });
-  }
-}
+const event = (...args) => add('event', 'params', ...args);
+const userProperty = (...args) => add('userProperty', 'value', ...args);
 const by = (map) => (profile) => map[profile] ?? [];
 
 // Event names

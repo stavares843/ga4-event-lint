@@ -1,6 +1,5 @@
 import { readFileSync } from 'fs';
 import { extname } from 'path';
-import { PROFILES } from './rules';
 import type { Profile } from './rules';
 import { checkCount, checkEvent, checkUserProperty, context, formatProblems } from './validate';
 import type { Problem, ValidateOptions } from './validate';
@@ -67,11 +66,7 @@ function propertyList(props: Catalogue['userProperties'], where: string): Array<
 export function validateCatalogue(source: string | Catalogue, options: ValidateOptions = {}): Problem[] {
   const catalogue = typeof source === 'string' ? loadCatalogue(source) : source;
   if (!catalogue || typeof catalogue !== 'object') throw new Error('A catalogue must be an object with "events" and/or "userProperties"');
-  const profile = options.profile ?? catalogue.profile;
-  if (profile !== undefined && !PROFILES.includes(profile)) {
-    throw new Error(`Unknown profile "${profile}". Use one of: ${PROFILES.join(', ')}`);
-  }
-  const ctx = context({ ...options, profile });
+  const ctx = context({ ...options, profile: options.profile ?? catalogue.profile });
   const where = typeof source === 'string' ? `${source}: ` : '';
   const events = eventList(catalogue.events, where);
   for (const event of events) checkEvent(ctx, event, `events.${event.name}.`);
