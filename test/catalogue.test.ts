@@ -87,6 +87,15 @@ test('the CLI exits 0, 1 and 2', () => {
   assert.equal(main([join(dir, 'missing.json')], () => {}, () => {}), 2);
 });
 
+test('the CLI refuses --profile without a value', () => {
+  const ok = file('noprofile.json', JSON.stringify({ events: [{ name: 'sign_up' }] }));
+  for (const argv of [[ok, '--profile'], [ok, '--profile', '--json']]) {
+    const errors: string[] = [];
+    assert.equal(main(argv, () => {}, (s) => errors.push(s)), 2);
+    assert.match(errors.join('\n'), /--profile needs a value: firebase, gtag, measurement-protocol/);
+  }
+});
+
 test('the CLI prints JSON and honours --no-personal-data', () => {
   const plan = file('pii.json', JSON.stringify({ events: [{ name: 'lead', params: { email: 'a@b.co' } }] }));
   let printed = '';

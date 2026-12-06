@@ -16,8 +16,14 @@ export function main(argv: string[], out: (s: string) => void = console.log, err
   let json = false;
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === '--profile') profile = argv[++i] as Profile;
-    else if (arg.startsWith('--profile=')) profile = arg.slice(10) as Profile;
+    if (arg === '--profile') {
+      const value = argv[++i];
+      if (value === undefined || value.startsWith('-')) {
+        err(`--profile needs a value: ${PROFILES.join(', ')}\n${USAGE}`);
+        return 2;
+      }
+      profile = value as Profile;
+    } else if (arg.startsWith('--profile=')) profile = arg.slice(10) as Profile;
     else if (arg === '--no-personal-data') personalData = false;
     else if (arg === '--json') json = true;
     else if (arg === '-h' || arg === '--help') {
