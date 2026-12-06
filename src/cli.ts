@@ -7,7 +7,7 @@ import type { Problem } from './validate';
 
 const USAGE = `Usage: ga4-event-lint <plan.json|plan.yaml>... [--profile ${PROFILES.join('|')}] [--no-personal-data] [--json]
 
-Exits 1 when any plan has a problem, 2 on a usage or read error.`;
+Exits 1 when any plan has a problem, 2 on a usage error or an unreadable or malformed plan.`;
 
 export function main(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
   const files: string[] = [];

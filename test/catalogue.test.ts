@@ -96,6 +96,24 @@ test('the CLI refuses --profile without a value', () => {
   }
 });
 
+test('a malformed entry is named in the error', () => {
+  assert.throws(() => lint.validateCatalogue({ events: [{ name: 'ok' }, null] } as never), /^Error: events\[1\] must be an object with a string "name", got null$/);
+  assert.throws(
+    () => lint.validateCatalogue({ userProperties: ['plan', { value: 'x' }] } as never),
+    /userProperties\[1\] must be a name or an object with a string "name", got \{"value":"x"\}/,
+  );
+});
+
+test('the CLI exits 2 on a malformed entry and names the file', () => {
+  const nullEvent = file('null-event.json', JSON.stringify({ events: [null] }));
+  const namelessProp = file('nameless.json', JSON.stringify({ userProperties: [{ value: 'x' }] }));
+  const errors: string[] = [];
+  assert.equal(main([nullEvent], () => {}, (s) => errors.push(s)), 2);
+  assert.equal(main([namelessProp], () => {}, (s) => errors.push(s)), 2);
+  assert.match(errors[0], /null-event\.json: events\[0\] must be an object/);
+  assert.match(errors[1], /nameless\.json: userProperties\[0\] must be a name or an object/);
+});
+
 test('the CLI prints JSON and honours --no-personal-data', () => {
   const plan = file('pii.json', JSON.stringify({ events: [{ name: 'lead', params: { email: 'a@b.co' } }] }));
   let printed = '';

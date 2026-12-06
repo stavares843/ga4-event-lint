@@ -113,7 +113,8 @@ npx ga4-event-lint plan.yaml --profile measurement-protocol --no-personal-data
 npx ga4-event-lint plan.json --json
 ```
 
-It exits 1 when there is a problem and 2 on a usage or read error.
+It exits 1 when there is a problem, and 2 on a usage error, a file it cannot read, or a
+malformed plan such as an event or user property without a `name` (the message names the entry).
 
 ## Swift
 

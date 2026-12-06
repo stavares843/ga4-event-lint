@@ -33,15 +33,30 @@ function paramsObject(params: Params): Record<string, unknown> {
   return params ?? {};
 }
 
-function eventList(events: Catalogue['events']): Array<{ name: string; params: Record<string, unknown> }> {
+function hasName(entry: unknown): entry is { name: string } {
+  return typeof entry === 'object' && entry !== null && typeof (entry as { name?: unknown }).name === 'string';
+}
+
+function eventList(events: Catalogue['events'], where: string): Array<{ name: string; params: Record<string, unknown> }> {
   if (!events) return [];
-  if (Array.isArray(events)) return events.map((e) => ({ name: e.name, params: paramsObject(e.params) }));
+  if (Array.isArray(events)) {
+    return events.map((e, i) => {
+      if (!hasName(e)) throw new Error(`${where}events[${i}] must be an object with a string "name", got ${JSON.stringify(e)}`);
+      return { name: e.name, params: paramsObject(e.params) };
+    });
+  }
   return Object.entries(events).map(([name, params]) => ({ name, params: paramsObject(params) }));
 }
 
-function propertyList(props: Catalogue['userProperties']): Array<{ name: string; value?: unknown }> {
+function propertyList(props: Catalogue['userProperties'], where: string): Array<{ name: string; value?: unknown }> {
   if (!props) return [];
-  if (Array.isArray(props)) return props.map((p) => (typeof p === 'string' ? { name: p } : p));
+  if (Array.isArray(props)) {
+    return props.map((p, i) => {
+      if (typeof p === 'string') return { name: p };
+      if (!hasName(p)) throw new Error(`${where}userProperties[${i}] must be a name or an object with a string "name", got ${JSON.stringify(p)}`);
+      return p;
+    });
+  }
   return Object.entries(props).map(([name, value]) => ({ name, value }));
 }
 
@@ -57,10 +72,11 @@ export function validateCatalogue(source: string | Catalogue, options: ValidateO
     throw new Error(`Unknown profile "${profile}". Use one of: ${PROFILES.join(', ')}`);
   }
   const ctx = context({ ...options, profile });
-  const events = eventList(catalogue.events);
+  const where = typeof source === 'string' ? `${source}: ` : '';
+  const events = eventList(catalogue.events, where);
   for (const event of events) checkEvent(ctx, event, `events.${event.name}.`);
   checkCount(ctx, 'event-count', new Set(events.map((e) => e.name)).size, 'events', 'event names');
-  const props = propertyList(catalogue.userProperties);
+  const props = propertyList(catalogue.userProperties, where);
   for (const prop of props) checkUserProperty(ctx, prop, `userProperties.${prop.name}`);
   checkCount(ctx, 'user-property-count', new Set(props.map((p) => p.name)).size, 'userProperties', 'user properties');
   return ctx.problems;
