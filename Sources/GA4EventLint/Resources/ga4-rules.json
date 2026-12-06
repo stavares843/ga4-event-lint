@@ -13,7 +13,7 @@
   },
   "charsets": {
     "ascii": { "label": "ASCII letters", "start": "^[A-Za-z]", "body": "^[A-Za-z0-9_]*$" },
-    "unicode": { "label": "letters", "start": "^\\p{L}", "body": "^[\\p{L}\\p{N}_]*$" }
+    "unicode": { "label": "letters", "start": "^\\p{L}", "body": "^[\\p{L}\\p{M}\\p{N}_]*$" }
   },
   "profiles": {
     "firebase": {

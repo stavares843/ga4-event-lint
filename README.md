@@ -155,7 +155,7 @@ documented rule.
 | Rule | FB | Web | MP | Source |
 | --- | --- | --- | --- | --- |
 | `event-name-length` | 40 | 40 | 40 | [Firebase][fb], [GA limits][limits], [MP limits][mp] |
-| `event-name-format`: starts with a letter, then letters, digits, `_` | ASCII | any letters | ASCII | [Firebase][fb], [naming rules][naming], [MP limits][mp] |
+| `event-name-format`: starts with a letter, then letters, digits, `_` | ASCII | any script's letters, including combining marks (`खरीदारी`) | ASCII | [Firebase][fb], [naming rules][naming], [MP limits][mp] |
 | `event-name-reserved` | 36 names | 21 names | 31 names | [Firebase Event][fbevent] and [naming rules][naming], [naming rules][naming], [MP reference][mpref] |
 | `event-name-reserved-prefix` | `firebase_` `google_` `ga_` | `query_id` | - | [Firebase][fb], [naming rules][naming] |
 | `event-count` (plan) | 500 | - | - | [Firebase][fb], [GA limits][limits] |

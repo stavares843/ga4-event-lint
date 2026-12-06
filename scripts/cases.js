@@ -38,6 +38,10 @@ event('non-English letters in an event name', ALL, 'événement_vu', {}, by({
   firebase: [['event-name-format', 'name']],
   'measurement-protocol': [['event-name-format', 'name']],
 }));
+event('combining marks in an event name', ALL, 'खरीदारी', {}, by({
+  firebase: [['event-name-format', 'name']],
+  'measurement-protocol': [['event-name-format', 'name']],
+}));
 event('40 non-English letters', ['gtag'], name(40, 'é'), {}, []);
 event('41 non-English letters', ['gtag'], name(41, 'é'), {}, [['event-name-length', 'name']]);
 event('session_start is reserved', ALL, 'session_start', {}, [['event-name-reserved', 'name']]);

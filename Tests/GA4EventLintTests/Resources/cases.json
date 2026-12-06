@@ -391,6 +391,43 @@
   ]
  },
  {
+  "id": "combining marks in an event name [firebase]",
+  "kind": "event",
+  "profile": "firebase",
+  "personalData": false,
+  "name": "खरीदारी",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
+  "id": "combining marks in an event name [gtag]",
+  "kind": "event",
+  "profile": "gtag",
+  "personalData": false,
+  "name": "खरीदारी",
+  "params": {},
+  "expect": []
+ },
+ {
+  "id": "combining marks in an event name [measurement-protocol]",
+  "kind": "event",
+  "profile": "measurement-protocol",
+  "personalData": false,
+  "name": "खरीदारी",
+  "params": {},
+  "expect": [
+   [
+    "event-name-format",
+    "name"
+   ]
+  ]
+ },
+ {
   "id": "40 non-English letters [gtag]",
   "kind": "event",
   "profile": "gtag",
