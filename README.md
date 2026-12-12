@@ -1,5 +1,7 @@
 # ga4-event-lint
 
+[![npm](https://img.shields.io/npm/v/ga4-event-lint)](https://www.npmjs.com/package/ga4-event-lint)
+
 Checks Google Analytics 4 and Firebase Analytics events, parameters and user
 properties against Google's documented limits and reserved names, so a tracking
 plan fails in CI instead of in production.
@@ -35,11 +37,9 @@ or in a unit test before anything ships.
 npm (Node 20 or later):
 
 ```sh
-npm install --save-dev github:stavares843/ga4-event-lint
+npm install --save-dev ga4-event-lint
 npm install --save-dev yaml   # only to read YAML plans
 ```
-
-Not on npm yet: the first npm release is on December 8, 2026.
 
 SwiftPM (iOS 15+, macOS 12+), in `Package.swift`:
 
