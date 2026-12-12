@@ -238,6 +238,11 @@ implementations are held to the same expectations; `npm test` fails if the
 committed file is stale. To change a limit, edit the rules file, the cases
 and this table together.
 
+## Related tools
+
+- [cookie-consent-check](https://github.com/stavares843/cookie-consent-check): prove nothing tracks before consent is given
+- [eslint-plugin-apollo-errors](https://github.com/stavares843/eslint-plugin-apollo-errors): catch Apollo Client errors your code never reads
+
 ## License
 
 MIT
